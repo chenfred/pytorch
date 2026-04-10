@@ -45,7 +45,9 @@ This is a PyTorch repository checked out from `release/2.1` branch, used specifi
   - `--ops` — 提取算子注册名
 - `.analysis/scripts/scan_operator_kernels.py` — Deep scan: __global__ functions, gpu_kernel calls, AT_DISPATCH, Foreach macros
   - Outputs `.analysis/reports/kernel_scan_data.json`
+- `.analysis/reports/cuda_kernels_report_v4.md` — **v4 完整报告** (~714行, 438表行, 全部展开无占位符)
+  - 11个类别 + 附录，含精确行号和核函数入口名
+  - 已通过源码抽查验证 (30+条目全部PASS)
 - `.analysis/reports/cuda_kernels_report_v3.md` — v3 详细报告 (逐文件核函数+dtype实例)
-  - `--ops` — 提取算子注册名
 - `.analysis/reports/cuda_kernels_report.md` — v1 报告 (仅目录+文件列表)
 - `.analysis/reports/cuda_kernels_report_v2.md` — v2 报告 (逐文件算子+实例数统计)
