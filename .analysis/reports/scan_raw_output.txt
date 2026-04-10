@@ -1,0 +1,2679 @@
+
+
+## ATen核心
+  AbsKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [abs_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3]
+  ActivationEluKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [elu_stub, elu_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationGeluKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationGluKernel.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [glu_stub, glu_jvp_stub]
+    __global__: [glu_backward_kernel(L76)]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationHardshrinkKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hardshrink_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationHardsigmoidKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hardsigmoid_stub, hardsigmoid_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationHardswishKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hardswish_stub, hardswish_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationHardtanhKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hardtanh_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationLeakyReluKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [leaky_relu_stub, leaky_relu_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationLogSigmoidKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [log_sigmoid_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationMishKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [mish_stub, mish_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationPreluKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [prelu_stub, prelu_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationSiluKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [silu_stub, silu_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationSoftplusKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [softplus_stub, softplus_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationSoftshrinkKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [softshrink_stub, shrink_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ActivationThresholdKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [threshold_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2]
+  AdaptiveAveragePooling.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [adaptive_average_pool(L53), adaptive_average_gradinput(L113), atomic_adaptive_average_gradinput(L169), adaptive_average_pool_nhwc(L230), adaptive_average_gradinput_nhwc(L328)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  AdaptiveAveragePooling3d.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [adaptiveaveragepool(L52), adaptiveaveragegradinput(L153), atomicadaptiveaveragegradinput(L251)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  AdaptiveMaxPooling2d.cu:
+    类型: 显式__global__
+    算子: [adaptive_max_pool2d_out_cuda, adaptive_max_pool2d_backward_out_cuda]
+    __global__: [adaptivemaxpool(L46), adaptivemaxgradinput(L112), atomicadaptivemaxgradinput(L159)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  AdaptiveMaxPooling3d.cu:
+    类型: 显式__global__
+    算子: [adaptive_max_pool3d_out_cuda, adaptive_max_pool3d_backward_out_cuda]
+    __global__: [adaptivemaxpool(L46), adaptivemaxgradinput(L160), atomicadaptivemaxgradinput(L236)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  AmpKernels.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [amp_update_scale_cuda_kernel(L181)]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  AveragePool2d.cu:
+    类型: 显式__global__
+    算子: [avg_pool2d_out_cuda, avg_pool2d_backward_out_cuda]
+    __global__: [avg_pool2d_out_cuda_frame(L33), avg_pool2d_out_cuda_frame_nhwc(L82), avg_pool2d_backward_out_cuda_frame(L131), avg_pool2d_backward_out_cuda_frame_nhwc(L187)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  AveragePool3d.cu:
+    类型: 显式__global__
+    算子: [avg_pool3d_out_cuda, avg_pool3d_backward_out_cuda]
+    __global__: [avg_pool3d_cuda_update_output(L36), avg_pool3d_cuda_update_output(L105), avg_pool3d_single_backward_out_frame_stride1(L171), avg_pool3d_cuda_update_grad_input_atomic(L216), avg_pool3d_cuda_update_grad_input(L275)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryBitwiseOpsKernels.cu:
+    类型: 其他(无直接kernel)
+    算子: [bitwise_and_stub, bitwise_or_stub, bitwise_xor_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  BinaryDivFloorKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [div_floor_stub]
+    __global__: [无]
+    gpu_kernel调用: 3
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryDivTrueKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [div_true_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  BinaryDivTruncKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [div_trunc_stub]
+    __global__: [无]
+    gpu_kernel调用: 3
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryGeometricKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [atan2_stub, hypot_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryLogicalOpsKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [logical_and_stub, logical_or_stub, logical_xor_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  BinaryMiscBackwardOpsKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [sigmoid_backward_stub, logit_backward_stub, tanh_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 6
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryMiscOpsKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [smooth_l1_stub, huber_stub, mse_stub, xlogy_stub, xlog1py_stub]
+    __global__: [无]
+    gpu_kernel调用: 5
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryMulKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [mul_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  BinaryRemainderKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [remainder_stub, fmod_stub]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2]
+  BinaryShiftOpsKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [lshift_stub, rshift_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES]
+  Bucketization.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [searchsorted_cuda_kernel(L62)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2]
+  CUDAScalar.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  Col2Im.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  CompareEQKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [eq_stub, ne_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  CompareKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [ge_stub, gt_stub, le_stub, lt_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3]
+  ComplexKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [complex_stub, polar_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND, AT_DISPATCH_FLOATING_TYPES]
+  ConvolutionMM2d.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  Copy.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [copy_stub]
+    __global__: [无]
+    gpu_kernel调用: 3
+    AT_DISPATCH: [AT_DISPATCH_QINT_TYPES]
+  CopysignKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [copysign_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  CrossKernel.cu:
+    类型: 显式__global__
+    算子: [cross_stub]
+    __global__: [cross_kernel(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND]
+  CumminmaxKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  CumprodKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  CumsumKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  DepthwiseConv2d.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [conv_depthwise2d_forward_kernel(L34), conv_depthwise2d_backward_kernel(L105), conv_depthwise2d_grad_weight_kernel(L176)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  DepthwiseConv3d.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [conv_depthwise3d_cuda_kernel(L28)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  DilatedMaxPool2d.cu:
+    类型: 显式__global__
+    算子: [max_pool2d_with_indices_out_cuda, max_pool2d_with_indices_backward_out_cuda]
+    __global__: [max_pool_forward_nchw(L45), max_pool_forward_nhwc(L84), max_pool_backward_nchw(L177), max_pool_backward_nhwc(L210)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  DilatedMaxPool3d.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [max_pool3d_with_indices_single_out_frame(L34), max_pool3d_with_indices_backward_single_out_frame(L186)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  DistanceKernel.cu:
+    类型: 显式__global__
+    算子: [pdist_forward_stub, pdist_backward_stub, cdist_stub, cdist_backward_stub]
+    __global__: [pdist_kernel_cuda_impl(L96), cdist_backward_kernel_cuda_impl(L123), pdist_backward_kernel_cuda_impl(L155), cdist_kernel_cuda_impl(L188)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  DistributionBernoulli.cu:
+    类型: 其他(无直接kernel)
+    算子: [bernoulli_tensor_stub, bernoulli_scalar_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionCauchyKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [cauchy_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionExponentialKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [exponential_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionGeometricKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [geometric_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionLogNormalKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [log_normal_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionNormal.cu:
+    类型: 其他(无直接kernel)
+    算子: [normal_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionRandomKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [random_from_to_stub, random_stub, random_full_64_bits_range_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  DistributionUniform.cu:
+    类型: 其他(无直接kernel)
+    算子: [uniform_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  Distributions.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 3
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES]
+  Dropout.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  Embedding.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [embedding_backward_kernel(L135), renorm_kernel(L197)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2]
+  EmbeddingBackwardKernel.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [compute_grad_weight_bags(L81), compute_grad_weight(L124), sum_and_scatter(L160), compute_num_of_partial_segments(L193), write_num_of_segments_for_legacy_thrust_path(L200)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2]
+  EmbeddingBag.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [EmbeddingBag_updateOutputKernel_max(L65), EmbeddingBag_updateOutputKernel_sum_mean(L115), EmbeddingBag_accGradParametersKernel_max(L243), _embedding_bag_per_sample_weights_backward_kernel(L474)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_INDEX_TYPES]
+  FillKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [fill_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [无]
+  FlattenIndicesKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [无]
+  ForeachBinaryOpList.cu:
+    类型: 宏生成(Foreach)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  ForeachBinaryOpScalar.cu:
+    类型: 宏生成(Foreach)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  ForeachBinaryOpScalarList.cu:
+    类型: 宏生成(Foreach)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  ForeachBinaryOpScalarTensor.cu:
+    类型: 宏生成(Foreach)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  ForeachPointwiseOp.cu:
+    类型: 宏生成(Foreach)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  ForeachReduceOp.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [lpnorm_cleanup(L96)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ForeachTernaryOp.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  ForeachUnaryOp.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_TYPES_AND, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  FractionalMaxPool2d.cu:
+    类型: 显式__global__
+    算子: [fractional_max_pool2d_out_cuda, fractional_max_pool2d_backward_cuda]
+    __global__: [fractional_max_pool2d_out_cuda_frame(L47), fractional_max_pool2d_backward_out_cuda_frame(L104)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  FractionalMaxPool3d.cu:
+    类型: 显式__global__
+    算子: [fractional_max_pool3d_out_cuda]
+    __global__: [fractional_max_pool3d_out_frame(L54), fractional_max_pool3d_backward_out_frame(L120)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  FunctionOfAMatrixUtilsKernel.cu:
+    类型: 显式__global__
+    算子: [_compute_linear_combination_stub]
+    __global__: [_elemwise_kernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  FusedAdamKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  FusedAdamWKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  GcdLcmKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [gcd_stub, lcm_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES]
+  GridSampler.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [grid_sampler_2d_kernel(L26), grid_sampler_3d_kernel(L156), grid_sampler_2d_backward_kernel(L312), grid_sampler_3d_backward_kernel(L518)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  IGammaKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [igamma_stub, igammac_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  Im2Col.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  IndexKernel.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [index_stub, index_fill_stub, index_copy_stub, index_put_stub, put_stub, take_stub, flip_stub]
+    __global__: [index_elementwise_kernel(L27), masked_scatter_size_check(L347)]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  Indexing.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [index_add_cuda_out, index_reduce_cuda_out]
+    __global__: [indexing_backward_kernel(L48), indexing_backward_kernel_stride_1(L126), indexing_backward_kernel_small_stride(L182), indexing_backward_kernel_quantized(L226), indexFuncSmallIndex(L730), indexFuncLargeIndex(L779), indexSelectSmallIndex(L1224), indexSelectLargeIndex(L1267)]
+    gpu_kernel调用: 5
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES]
+  LegacyThrustHelpers.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  Lerp.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [lerp_kernel_tensor_weight, lerp_kernel_scalar_weight]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  LinearAlgebra.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [unpack_pivots_stub, addr_stub]
+    __global__: [_elementwise_kernel(L75)]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  LogAddExpKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [logaddexp_stub, logaddexp2_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND]
+  LogcumsumexpKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  Loss.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [nll_loss_forward_out_cuda, nll_loss_backward_out_cuda]
+    __global__: [nll_loss_forward_no_reduce_cuda_kernel(L172), nll_loss_forward_reduce_cuda_kernel_1d(L194), nll_loss_forward_reduce_cuda_kernel_2d(L230), nll_loss_backward_no_reduce_cuda_kernel(L408), nll_loss_backward_reduce_cuda_kernel_1d(L429), nll_loss_backward_reduce_cuda_kernel_2d(L452)]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_SWITCH, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  LossCTC.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  MaxMinElementwiseKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [maximum_stub, minimum_stub, fmax_stub, fmin_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  MaxUnpooling.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [max_unpooling2d_forward_kernel(L31), max_unpooling3d_forward_kernel(L53), max_unpooling2d_backward_kernel(L75), max_unpooling3d_backward_kernel(L95)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND]
+  MultiLabelMarginCriterion.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [multilabel_margin_loss_forward_kernel(L57), multilabel_margin_loss_backward_kernel(L129)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  MultiMarginLoss.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [MultiMarginLoss_forward_kernel(L24), MultiMarginLoss_backward_kernel(L69)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  MultinomialKernel.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [renormRowsL1(L51), sampleMultinomialOnce(L190)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  NLLLoss2d.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [nll_loss2d_forward_no_reduce_kernel(L49), nll_loss2d_forward_kernel(L79), nll_loss2d_forward_size_average_kernel(L126), nll_loss2d_backward_no_reduce_kernel(L135), nll_loss2d_backward_kernel(L163)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  NaiveConvolutionTranspose2d.cu:
+    类型: 其他(无直接kernel)
+    算子: [slow_conv_transpose2d_structured_cuda]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  NaiveConvolutionTranspose3d.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  NaiveDilatedConvolution.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  Nonzero.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [write_indices(L37)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  Normalization.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 7
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  PointwiseOpsKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [addcdiv_stub, addcmul_stub, smooth_l1_backward_stub, huber_backward_stub, mse_backward_stub]
+    __global__: [无]
+    gpu_kernel调用: 7
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  PowKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [pow_tensor_tensor_stub, pow_tensor_scalar_stub]
+    __global__: [无]
+    gpu_kernel调用: 11
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND2]
+  RNN.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [lstm_cell_forward(L100), lstm_cell_backward(L187), gru_cell_forward(L252), gru_cell_backward(L322)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  Randperm.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND]
+  RangeFactories.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [elementwise_kernel_with_index(L40)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND2]
+  RecordStream.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  Reduce.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  ReduceAMinMaxKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  ReduceArgMaxKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [argmax_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES]
+  ReduceArgMinKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [argmin_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES]
+  ReduceLogicKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [and_stub, or_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  ReduceMaxValuesKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [max_values_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  ReduceMinValuesKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [min_values_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  ReduceMomentKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [std_var_stub, mean_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX]
+  ReduceNormKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES]
+  ReduceSumProdKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [sum_stub, nansum_stub, prod_stub]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  ReflectionPad.cu:
+    类型: 显式__global__
+    算子: [reflection_pad1d_out_cuda, reflection_pad1d_backward_out_cuda, reflection_pad3d_out_cuda, reflection_pad3d_backward_out_cuda]
+    __global__: [reflection_pad1d_out_kernel(L96), reflection_pad1d_backward_out_kernel(L110), reflection_pad2d_out_kernel(L125), reflection_pad2d_backward_out_kernel(L145), reflection_pad3d_out_kernel(L213), reflection_pad3d_backward_out_kernel(L242)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2]
+  RenormKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [renorm_scale_factor_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES]
+  Repeat.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [compute_cuda_kernel(L14)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES]
+  ReplicationPadding.cu:
+    类型: 显式__global__
+    算子: [replication_pad1d_out_cuda, replication_pad1d_backward_out_cuda, replication_pad2d_out_cuda, replication_pad3d_out_cuda]
+    __global__: [replication_pad_forward_kernel1d(L41), replication_pad_backward_kernel(L65), replication_pad_forward_kernel2d(L89), replication_pad_backward_kernel(L118), replication_pad_forward_kernel3d(L147), replication_pad_backward_kernel(L186)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND]
+  RreluWithNoise.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [rrelu_with_noise_cuda_kernel(L23)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  ScatterGatherKernel.cu:
+    类型: 显式__global__
+    算子: [gather_stub, scatter_stub, scatter_fill_stub, scatter_add_stub, scatter_reduce_stub, scatter_scalar_reduce_stub, scatter_reduce_two_stub]
+    __global__: [_scatter_gather_elementwise_kernel(L88)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2]
+  SegmentReduce.cu:
+    类型: 显式__global__
+    算子: [_segment_reduce_lengths_stub, _segment_reduce_offsets_stub]
+    __global__: [post_sum_div_kernel(L66), segment_reduce_forward_kernel(L87), segment_reduce_backward_kernel(L157)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2]
+  Shape.cu:
+    类型: 显式__global__
+    算子: [cat_out_cuda]
+    __global__: [CatArrayBatchedCopy(L143), CatArrayBatchedCopy_aligned16_contig(L184)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  SoftMax.cu:
+    类型: 显式__global__
+    算子: [log_softmax_cuda_out, log_softmax_backward_cuda_out, softmax_cuda_out, softmax_backward_cuda_out]
+    __global__: [cunn_SpatialSoftMaxForward(L215), cunn_SpatialSoftMaxBackward(L273)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  Sort.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3]
+  SortImpl.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  SortStable.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [sort_postprocess_kernel(L56), fill_index_and_segment_kernel(L80), fill_reverse_indices_kernel(L93)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3]
+  Sorting.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [gatherKthValue(L24), gatherMedian(L92)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND]
+  SparseBinaryOpIntersectionKernel.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [apply_kernel(L48)]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  SparseMM.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  SpectralOps.cu:
+    类型: 显式__global__
+    算子: [fft_fill_with_conjugate_symmetry_stub]
+    __global__: [_fft_conjugate_copy_kernel(L75)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  StepKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [nextafter_stub, heaviside_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND, AT_DISPATCH_ALL_TYPES_AND3]
+  SummaryOps.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [kernelHistogram1D(L65)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_ALL_TYPES]
+  TensorCompare.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [where_kernel, isposinf_stub, isneginf_stub, clamp_stub, clamp_scalar_stub, clamp_min_scalar_stub, clamp_max_scalar_stub]
+    __global__: [_assert_async_cuda_kernel(L105), _assert_async_cuda_kernel(L109), _assert_async_cuda_kernel(L112)]
+    gpu_kernel调用: 5
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  TensorFactories.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES]
+  TensorModeKernel.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND3, AT_DISPATCH_ALL_TYPES_AND3]
+  TensorTopK.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [gatherTopK(L40), fill(L238), radixFindKthValues(L249), computeBlockwiseWithinKCounts(L400), computeBlockwiseKthCounts(L478), gatherTopK(L496)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2]
+  TensorTransformations.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [kernel_pointwise_flip_apply2(L27), flip_cuda_kernel(L50), roll_cuda_kernel(L84)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  TriangularOps.cu:
+    类型: 显式__global__
+    算子: [tril_cuda, triu_cuda]
+    __global__: [triu_tril_kernel(L28)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  UnaryComplexKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [angle_stub, conj_physical_stub]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_SWITCH]
+  UnaryFractionKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [ceil_stub, frac_stub, floor_stub, reciprocal_stub, round_stub, round_decimals_stub, trunc_stub]
+    __global__: [无]
+    gpu_kernel调用: 7
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGammaKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [digamma_stub, polygamma_stub, lgamma_stub]
+    __global__: [无]
+    gpu_kernel调用: 4
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  UnaryGeometricAcosKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [acos_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricAcoshKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [acosh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricAsinKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [asin_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricAsinhKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [asinh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricAtanKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [atan_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricAtanhKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [atanh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricCosKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [cos_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricCoshKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [cosh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricSinKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [sin_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricSinhKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [sinh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricTanKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [tan_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryGeometricTanhKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [tanh_stub]
+    __global__: [无]
+    gpu_kernel调用: 2
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryLogKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [log_stub, log10_stub, log2_stub, log1p_stub]
+    __global__: [无]
+    gpu_kernel调用: 7
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnaryOpsKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [bitwise_not_stub, exp_stub, expm1_stub, rsqrt_stub, sqrt_stub, nan_to_num_stub, frexp_stub]
+    __global__: [无]
+    gpu_kernel调用: 15
+    AT_DISPATCH: [AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND]
+  UnarySignKernels.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [logical_not_stub, neg_stub, sign_stub, signbit_stub, sgn_stub]
+    __global__: [无]
+    gpu_kernel调用: 8
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnarySpecialOpsKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [exp2_stub, i0_stub, special_i0e_stub, special_i1_stub, special_i1e_stub, sigmoid_stub, sinc_stub, logit_stub, erf_stub, erfc_stub, erfinv_stub, kaiser_window_stub, special_entr_stub, special_ndtri_stub, special_log_ndtr_stub, special_erfcx_stub]
+    __global__: [无]
+    gpu_kernel调用: 18
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UnfoldBackwardKernel.cu:
+    类型: 显式__global__
+    算子: [unfold_backward_stub]
+    __global__: [_unfold_backward_elementwise_kernel(L24)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND3]
+  Unique.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2, AT_DISPATCH_ALL_TYPES_AND2]
+  UniqueCub.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [adjacent_difference_kernel(L24), scatter_kernel(L33), unique_bool_write_inverse_indices(L194), unique_bool_write_output(L211)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  UpSampleBicubic2d.cu:
+    类型: 显式__global__
+    算子: [upsample_bicubic2d_out_cuda, upsample_bicubic2d_backward_out_cuda]
+    __global__: [upsample_bicubic2d_out_frame(L24), upsample_bicubic2d_backward_out_frame(L99)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UpSampleBilinear2d.cu:
+    类型: 显式__global__
+    算子: [upsample_bilinear2d_out_cuda, upsample_bilinear2d_backward_out_cuda, _upsample_bilinear2d_aa_out_cuda, _upsample_bilinear2d_aa_backward_out_cuda, _upsample_bicubic2d_aa_out_cuda, _upsample_bicubic2d_aa_backward_out_cuda]
+    __global__: [upsample_bilinear2d_out_frame(L35), upsample_bilinear2d_nhwc_out_frame(L84), upsample_bilinear2d_backward_out_frame(L133), upsample_bilinear2d_backward_nhwc_out_frame(L198), upsample_gen2d_aa_out_frame(L474), upsample_gen2d_aa_backward_out_frame(L567)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UpSampleLinear1d.cu:
+    类型: 显式__global__
+    算子: [upsample_linear1d_out_cuda, upsample_linear1d_backward_out_cuda]
+    __global__: [upsample_linear1d_out_frame(L27), upsample_linear1d_out_frame_backward(L74)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  UpSampleNearest1d.cu:
+    类型: 显式__global__
+    算子: [upsample_nearest1d_out_cuda, _upsample_nearest_exact1d_out_cuda, upsample_nearest1d_backward_out_cuda, _upsample_nearest_exact1d_backward_out_cuda]
+    __global__: [upsample_nearest1d_out_frame(L38), upsample_nearest1d_backward_out_frame(L70)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  UpSampleNearest2d.cu:
+    类型: 显式__global__
+    算子: [upsample_nearest2d_out_cuda, _upsample_nearest_exact2d_out_cuda, upsample_nearest2d_backward_out_cuda, _upsample_nearest_exact2d_backward_out_cuda]
+    __global__: [upsample_nearest2d_out_frame(L41), upsample_nearest2d_nhwc_out_frame(L84), upsample_nearest2d_backward_out_frame(L114), upsample_nearest2d_backward_nhwc_out_frame(L166)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  UpSampleNearest3d.cu:
+    类型: 显式__global__
+    算子: [upsample_nearest3d_out_cuda, _upsample_nearest_exact3d_out_cuda, upsample_nearest3d_backward_out_cuda, _upsample_nearest_exact3d_backward_out_cuda]
+    __global__: [upsample_nearest3d_out_frame(L43), upsample_nearest3d_backward_out_frame(L88)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  UpSampleTrilinear3d.cu:
+    类型: 显式__global__
+    算子: [upsample_trilinear3d_out_cuda, upsample_trilinear3d_backward_out_cuda]
+    __global__: [upsample_trilinear3d_out_frame(L40), upsample_trilinear3d_backward_out_frame(L124)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  ValidateCompressedIndicesKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [无]
+  WeightNorm.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  ZetaKernel.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [zeta_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  airy_ai.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_airy_ai_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  bessel_j0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_bessel_j0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  bessel_j1.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_bessel_j1_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  bessel_y0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_bessel_y0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  bessel_y1.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_bessel_y1_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  chebyshev_polynomial_t.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [chebyshev_polynomial_t_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  chebyshev_polynomial_u.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [chebyshev_polynomial_u_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  chebyshev_polynomial_v.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [chebyshev_polynomial_v_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  chebyshev_polynomial_w.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [chebyshev_polynomial_w_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  fused_adam_amsgrad_impl.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  fused_adam_impl.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  fused_adamw_amsgrad_impl.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  fused_adamw_impl.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  group_norm_kernel.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [GroupNormKernel, GroupNormBackwardKernel]
+    __global__: [RowwiseMomentsCUDAKernel(L32), ComputeFusedParamsCUDAKernel(L75), Compute1dBackwardFusedParamsCUDAKernel(L100), GammaBeta1dBackwardCUDAKernel1(L147), GammaBeta1dBackwardCUDAKernel2(L185), ComputeInternalGradientsCUDAKernel(L278), ComputeBackwardFusedParamsCUDAKernel(L309), GammaBetaBackwardCUDAKernel1(L357), GammaBetaBackwardCUDAKernel2(L393)]
+    gpu_kernel调用: 11
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  hermite_polynomial_h.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hermite_polynomial_h_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  hermite_polynomial_he.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [hermite_polynomial_he_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  laguerre_polynomial_l.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [laguerre_polynomial_l_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  layer_norm_kernel.cu:
+    类型: 显式__global__
+    算子: [LayerNormKernel, LayerNormBackwardKernel]
+    __global__: [RowwiseMomentsCUDAKernel(L47), LayerNormForwardCUDAKernel(L86), vectorized_layer_norm_kernel(L293), layer_norm_grad_input_kernel(L372), GammaBetaBackwardSimpleCUDAKernel(L387), GammaBetaBackwardCUDAKernel_32x32(L418), GammaBetaBackwardCUDAKernel(L521)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES_AND2]
+  legendre_polynomial_p.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [legendre_polynomial_p_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  modified_bessel_i0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_modified_bessel_i0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  modified_bessel_i1.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_modified_bessel_i1_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  modified_bessel_k0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_modified_bessel_k0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  modified_bessel_k1.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_modified_bessel_k1_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  scaled_modified_bessel_k0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_scaled_modified_bessel_k0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  scaled_modified_bessel_k1.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_scaled_modified_bessel_k1_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  shifted_chebyshev_polynomial_t.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [shifted_chebyshev_polynomial_t_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  shifted_chebyshev_polynomial_u.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [shifted_chebyshev_polynomial_u_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  shifted_chebyshev_polynomial_v.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [shifted_chebyshev_polynomial_v_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  shifted_chebyshev_polynomial_w.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [shifted_chebyshev_polynomial_w_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  spherical_bessel_j0.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [special_spherical_bessel_j0_stub]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+
+## Caffe2-RNN
+  recurrent_network_op_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Caffe2优化器
+  adadelta_op_gpu.cu:
+    类型: 显式__global__
+    算子: [Adadelta, SparseAdadelta]
+    __global__: [AdadeltaUpdateKernel(L9), SparseAdadeltaKernel(L56)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  adagrad_fused_op_gpu.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [gradient_mean_kernel(L93), sparse_adagrad_fused_length_sum_gradient_kernel(L111), sparse_adagrad_fused_length_weighted_sum_gradient_kernel(L177), linear_index_weight_offsets_dedup_kernel(L257), rowwise_sparse_adagrad_fused_length_sum_gradient_dedup_kernel(L283)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  adagrad_op_gpu.cu:
+    类型: 显式__global__
+    算子: [Adagrad, SparseAdagrad]
+    __global__: [AdagradUpdate(L11), SparseAdagradKernel(L52), RowWiseSparseAdagradKernel(L86)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  adam_op_gpu.cu:
+    类型: 显式__global__
+    算子: [Adam, SparseAdam]
+    __global__: [AdamUpdate(L9), AdamCompute(L54), AdamComputeOutputGrad(L102), SparseAdamKernel(L153), SparseAdamOutputGradKernel(L181), RowWiseSparseAdamKernel(L212), RowWiseSparseAdamOutputGradKernel(L259)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fp16_momentum_sgd_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [FP16MomentumSGDKernel(L14), FP16MomentumSGDFP32Kernel(L101)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fp32_momentum_sgd_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [FP32MomentumSGDKernel(L9)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lars_op_gpu.cu:
+    类型: 显式__global__
+    算子: [Lars]
+    __global__: [ComputeLearningRateKernel(L5)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  momentum_sgd_op_gpu.cu:
+    类型: 显式__global__
+    算子: [MomentumSGD, MomentumSGDUpdate, SparseMomentumSGDUpdate]
+    __global__: [MomentumSGDKernel(L14), SparseMomentumSGDKernel(L98)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  rmsprop_op_gpu.cu:
+    类型: 显式__global__
+    算子: [RmsProp]
+    __global__: [RmsPropUpdate(L7)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  yellowfin_op_gpu.cu:
+    类型: 显式__global__
+    算子: [YellowFin]
+    __global__: [GetLrMuKernel(L10), MomentumSgdKernel(L40)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Caffe2图像
+  transform_gpu.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [transform_kernel(L18)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Caffe2工具
+  broadcast.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [AffineChannelNCHWCUDAKernel(L12), AffineChannelNHWCCUDAKernel(L44)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elementwise.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [SinCosCUDAKernel(L21), AxpyCUDAKernel(L35), AxpyCUDAKernel(L49), AxpbyCUDAKernel(L111), AxpbyCUDAKernel(L119), ScaleCUDAKernel(L215), ScaleCUDAKernel(L222)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reduce.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [RowwiseReduceCUDAKernel(L26), ColwiseReduceCUDAKernel(L50), BothEndsReduceCUDAKernel(L75), ReduceTensorCUDAKernel(L105), ColwiseMomentsCUDAKernel(L272), BothEndsMomentsCUDAKernel(L304), MomentsCUDAKernel(L341)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  transpose.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [BatchTranspose2DCUDAKernel(L23), TransposeCUDAKernel(L119)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  math_gpu.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [SimpleBinaryOpCUDAKernel(L88), RowwiseBinaryOpCUDAKenel(L100), ColwiseBinaryOpCUDAKenel(L116), BroadcastBinaryOpCUDAKernel(L132), AddStripedBatchKernel(L1425), SumKernel(L1622), SumConvertKernel(L1665), Im2ColNCHWCUDAKernel(L1871), Im2ColNHWCCUDAKernel(L1926), Col2ImNCHWCUDAKernel(L1977), Col2ImNHWCCUDAKernel(L2032), Im2ColNdNCHWCUDAKernel(L2085), RowwiseReduceKernel(L2624), ColwiseReduceKernel(L2647), BroadcastCUDAKernel(L2728)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Caffe2核心
+  context_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Caffe2算子
+  abs_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  accumulate_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Accumulate]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  accuracy_op.cu:
+    类型: 显式__global__
+    算子: [Accuracy]
+    __global__: [AccuracyKernel(L12), AccuracyDivideKernel(L43)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  acos_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [AcosGradientCUDAKernel(L12)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  affine_channel_op.cu:
+    类型: 显式__global__
+    算子: [AffineChannel]
+    __global__: [AffineChannelScaleBiasBackwardCUDAKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  alias_with_name.cu:
+    类型: 其他(无直接kernel)
+    算子: [AliasWithName]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  arg_ops.cu:
+    类型: 显式__global__
+    算子: [ArgMax, ArgMin]
+    __global__: [ComputeArgCUDAKernel(L24)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  asin_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [AsinGradientCUDAKernel(L12)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  assert_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Assert]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  async_net_barrier_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [AsyncNetBarrier]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  atan_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  batch_gather_ops.cu:
+    类型: 显式__global__
+    算子: [BatchGather, BatchGatherGradient]
+    __global__: [BatchGatherGradientKernel(L26)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  batch_matmul_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [BatchMatMul]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  batch_moments_op.cu:
+    类型: 显式__global__
+    算子: [BatchMoments]
+    __global__: [BatchMomentsCUDAKernel(L16), BatchMomentsGradientCUDAKernel(L53)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  batch_permutation_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [BatchPermutationKernel(L10)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  batch_sparse_to_dense_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [FillInDenseValuesKernel(L47), FillInSparseValuesKernel(L67)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  boolean_mask_ops.cu:
+    类型: 显式__global__
+    算子: [BooleanMask, SequenceMask]
+    __global__: [BooleanMaskCopyKernel(L11), sequenceMaskKernel(L127), repeatedSequenceMaskKernel(L155), windowMaskKernel(L172)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  boolean_unmask_ops.cu:
+    类型: 显式__global__
+    算子: [BooleanUnmask]
+    __global__: [ComputeIndicesKernel(L12), FillValuesKernel(L29)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  bucketize_op.cu:
+    类型: 显式__global__
+    算子: [Bucketize]
+    __global__: [BucketizeOpKernel(L9)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cast_op.cu:
+    类型: 显式__global__
+    算子: [Cast]
+    __global__: [CastKernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cbrt_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  ceil_op.cu:
+    类型: 显式__global__
+    算子: [Ceil]
+    __global__: [CeilKernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  channel_backprop_stats_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ChannelBackpropStatsBlockKernel(L30), ChannelBackpropStatsFinalSumsKernel(L97)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  channel_shuffle_op.cu:
+    类型: 显式__global__
+    算子: [ChannelShuffle]
+    __global__: [ChannelShuffleNCHWKernel(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  channel_stats_op.cu:
+    类型: 显式__global__
+    算子: [ChannelStats]
+    __global__: [ChannelStatsNCHWCUDAKernel(L11), ChannelStatsNHWCCUDAKernel(L46)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  channelwise_conv3d_op_cudnn.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [DepthwiseConv3dGPUKernelNCHW(L42), DepthwiseConv3dBackpropFilterGPUKernelNCHW(L145), DepthwiseConv3dBackpropInputGPUKernelNCHW(L265)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  clip_op.cu:
+    类型: 显式__global__
+    算子: [Clip, ClipGradient]
+    __global__: [ClipKernel(L26), ClipGradientKernel(L34)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  copy_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Copy]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cos_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cosh_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [CoshGradientCUDAKernel(L13)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cosine_embedding_criterion_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [CECKernel(L8), CECGradientKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cross_entropy_op.cu:
+    类型: 显式__global__
+    算子: [LabelCrossEntropy, LabelCrossEntropyGradient, MakeTwoClass, MakeTwoClassGradient, CrossEntropy, CrossEntropyGradient]
+    __global__: [LabelCrossEntropyKernel(L13), LabelCrossEntropyGradientKernel(L21), MakeTwoClassKernel(L104), MakeTwoClassGradientKernel(L111), SigmoidCrossEntropyWithLogitsKernel(L191), SigmoidCrossEntropyGradientWithLogitsKernel(L223), WeightedSigmoidCrossEntropyWithLogitsKernel(L328), WeightedSigmoidCrossEntropyGradientWithLogitsKernel(L351)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cube_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  data_couple_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [DataCouple]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  deform_conv_op.cu:
+    类型: 混合(显式__global__+框架gpu_kernel)
+    算子: [DeformConv]
+    __global__: [deformable_im2col_gpu_kernel(L228), deformable_col2im_gpu_kernel(L349), deformable_col2im_coord_gpu_kernel(L483)]
+    gpu_kernel调用: 3
+    AT_DISPATCH: [无]
+  depthwise_3x3_conv_op_cudnn.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [DepthwiseConv2dGPUKernelNCHW(L36), DepthwiseConv2dBackpropFilterGPUKernelNCHW(L117), DepthwiseConv2dBackpropInputGPUKernelNCHW(L212)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  distance_op.cu:
+    类型: 显式__global__
+    算子: [SquaredL2Distance, SquaredL2DistanceGradient, L1Distance, DotProduct]
+    __global__: [SquaredL2DistanceKernel(L15), L1DistanceKernel(L133), L1DistanceGradientKernel(L187), Scale2AxpyScale(L285), DotProductGradientKernel(L506)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  dropout_op.cu:
+    类型: 显式__global__
+    算子: [Dropout, DropoutGrad]
+    __global__: [DropoutKernel(L7), DropoutGradientKernel(L57)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elementwise_div_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ComputeDivAGradientCUDAKernel(L21), ComputeSimpleDivBGradientCUDAKernel(L67), ComputeDivBGradientCUDAKernel(L83)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elementwise_linear_op.cu:
+    类型: 显式__global__
+    算子: [ElementwiseLinear, ElementwiseLinearGradient]
+    __global__: [ElementwiseLinearKernel(L14), ElementwiseLinearGradientKernel(L23)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elementwise_mul_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ComputeMulGradientCUDAKernel(L21), ComputeMulGradientOuterCUDAKernel(L67)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elementwise_ops.cu:
+    类型: 其他(无直接kernel)
+    算子: [SumReduceLike]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  elu_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [EluCUDAKernel(L13), EluGradientCUDAKernel(L29)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  enforce_finite_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [EnforceFinite]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  ensure_cpu_output_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [EnsureCPUOutput]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  erf_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ErfGradientCUDAKernel(L12)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  filler_op.cu:
+    类型: 显式__global__
+    算子: [UniformFill, UniformIntFill, ConstantFill, DiagonalFill, GaussianFill, XavierFill, MSRAFill, RangeFill, LengthsRangeFill]
+    __global__: [FillRangeKernel(L9), FillDiagonalKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  find_op.cu:
+    类型: 显式__global__
+    算子: [Find]
+    __global__: [FindKernel(L9)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  floor_op.cu:
+    类型: 显式__global__
+    算子: [Floor]
+    __global__: [FloorKernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  gather_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Gather]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  gelu_op.cu:
+    类型: 显式__global__
+    算子: [Gelu, GeluGradient]
+    __global__: [GeluCUDAKernel(L23), FastGeluCUDAKernel(L38), FastGeluCUDAKernel(L42)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  generate_proposals_op.cu:
+    类型: 显式__global__
+    算子: [GenerateProposals]
+    __global__: [GeneratePreNMSUprightBoxesKernel(L18), GeneratePreNMSRotatedBoxesKernel(L136), WriteUprightBoxesOutput(L278), WriteRotatedBoxesOutput(L302), InitializeDataKernel(L327)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  generate_proposals_op_util_nms_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  given_tensor_byte_string_to_uint8_fill_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  given_tensor_fill_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [GivenTensorFill, GivenTensorIntFill]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  glu_op.cu:
+    类型: 显式__global__
+    算子: [Glu]
+    __global__: [glu_kernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  group_norm_op.cu:
+    类型: 显式__global__
+    算子: [GroupNorm]
+    __global__: [ComputeFusedParamsCUDAKernel(L20), GroupNormForwardCUDAKernel(L60), ComputeInternalGradientsNCHWCUDAKernel(L110), ComputeYGradientScaleCUDAKernel(L151), ComputeXScaleAndBiasCUDAKernel(L172), GroupNormBackwardCUDAKernel(L232), GammaBetaBackwardCUDAKernel(L303)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  gru_unit_op_gpu.cu:
+    类型: 显式__global__
+    算子: [GRUUnit, GRUUnitGradient]
+    __global__: [GRUUnitKernel(L17), GRUUnitGradientKernel(L45)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  half_float_ops.cu:
+    类型: 显式__global__
+    算子: [FloatToHalf, HalfToFloat, Float16UniformFill]
+    __global__: [FloatToHalfKernel(L9), HalfToFloatKernel(L15)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  hard_sigmoid_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [HardSigmoidCUDAKernel(L13), HardSigmoidGradientCUDAKernel(L29)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  instance_norm_op.cu:
+    类型: 显式__global__
+    算子: [InstanceNorm]
+    __global__: [ComputeFusedParamsCUDAKernel(L12), InstanceNormForwardCUDAKernel(L37), ComputeInternalGradientsNCHWCUDAKernel(L59), ComputeFusedParams(L89), InstanceNormBackwardCUDAKernel(L124), GammaBetaBackwardCUDAKernel(L149)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  integral_image_op.cu:
+    类型: 显式__global__
+    算子: [IntegralImage]
+    __global__: [RowPassKernel(L7), RowPassGradientKernel(L45), ColPassGradientKernel(L88)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  layer_norm_op.cu:
+    类型: 显式__global__
+    算子: [LayerNorm, LayerNormGradient]
+    __global__: [ComputeSigmaAndFusedParamsCUDAKernel(L14), LayerNormForwardCUDAKernel(L46), LayerNormForwardCUDAKernel(L61), ComputeInternalGradientsCUDAKernel(L79), ComputeInternalGradientsCUDAKernel(L109), ComputeFusedParamsCUDAKernel(L140), LayerNormBackwardCUDAKernel(L167), LayerNormBackwardCUDAKernel(L184)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  leaky_relu_op.cu:
+    类型: 显式__global__
+    算子: [LeakyRelu]
+    __global__: [LeakyReluKernel(L9), LeakyReluGradientKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lengths_pad_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [LengthsPad]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lengths_tile_op.cu:
+    类型: 显式__global__
+    算子: [LengthsTile]
+    __global__: [lengthsTileKernel(L7)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  local_response_normalization_op.cu:
+    类型: 显式__global__
+    算子: [LRN, LRNGradient]
+    __global__: [LRNFillScaleNCHW(L8), LRNFillScaleNHWC(L57), LRNComputeOutput(L77), LRNComputeDiffNCHW(L85), LRNComputeDiffNHWC(L155)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  log1p_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  logit_op.cu:
+    类型: 显式__global__
+    算子: [LogitGradient]
+    __global__: [LogitKernel(L10), LogitGradientKernel(L19)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  loss_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [AveragedLoss]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lp_pool_op.cu:
+    类型: 显式__global__
+    算子: [LpPool]
+    __global__: [LpPoolForwardNCHW(L20), LpPoolForwardNHWC(L63), LpPoolBackwardNCHW(L103), LpPoolBackwardNHWC(L155)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lpnorm_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [LpNorm, LpNormGradient]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  lstm_unit_op_gpu.cu:
+    类型: 显式__global__
+    算子: [LSTMUnit]
+    __global__: [LSTMUnitKernel(L17), LSTMUnitGradientKernel(L52)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  margin_ranking_criterion_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [MRCKernel(L8), MRCGradientKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  max_pool_with_index.cu:
+    类型: 显式__global__
+    算子: [MaxPoolWithIndex, MaxPoolWithIndexGradient]
+    __global__: [MaxPoolForward(L14), MaxPoolBackward(L59)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  mean_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Mean, MeanGradient]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  mem_query_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [GetGPUMemoryUsage]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  minmax_ops.cu:
+    类型: 显式__global__
+    算子: [Min, MinGradient, Max, MaxGradient]
+    __global__: [SelectGradientCUDAKernel(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  mod_op.cu:
+    类型: 显式__global__
+    算子: [Mod]
+    __global__: [ModOpSimpleKernel(L10), ModOpKernel(L19)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  moments_op.cu:
+    类型: 显式__global__
+    算子: [Moments, MomentsGradient]
+    __global__: [ComputeMomentsGradientCUDAKernel(L14)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  multi_class_accuracy_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [MultiClassAccuracyKernel(L9), MultiClassAccuracyDivideKernel(L27)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  normalize_ops.cu:
+    类型: 显式__global__
+    算子: [Normalize, NormalizeL1]
+    __global__: [NormalizeKernel(L12), NormalizeGradientKernel(L45), NormalizeL1Kernel(L132)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  one_hot_ops.cu:
+    类型: 显式__global__
+    算子: [OneHot]
+    __global__: [OneHotOpKernel(L9)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  pack_segments.cu:
+    类型: 显式__global__
+    算子: [UnpackSegments, PackSegments]
+    __global__: [PackSegmentsKernel(L11), UnpackSegmentsKernel(L38)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  pad_op_gpu.cu:
+    类型: 显式__global__
+    算子: [PadImage, PadImageGradient]
+    __global__: [PadImageConstNCHW(L11), PadImageReflectNCHW(L31), PadImageEdgeNCHW(L52), PadImageConstNHWC(L69), PadImageReflectNHWC(L90), PadImageEdgeNHWC(L114), PadImageGradientConstNCHW(L134), PadImageGradientReflectNCHW(L150), PadImageGradientEdgeNCHW(L171), PadImageGradientConstNHWC(L188), PadImageGradientReflectNHWC(L206), PadImageGradientEdgeNHWC(L231)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  perplexity_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Perplexity]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  piecewise_linear_transform_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [PieceWiseLinearTransformGeneralKernel(L9), PieceWiseLinearTransformBinaryKernel1(L43), PieceWiseLinearTransformBinaryKernel2(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  pool_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [AveragePool1DForwardNCHWCUDAKernel(L17), AveragePool1DForwardNHWCCUDAKernel(L47), AveragePool2DForwardNCHWCUDAKernel(L79), AveragePool2DForwardNHWCCUDAKernel(L124), AveragePool3DForwardNCHWCUDAKernel(L172), AveragePool3DForwardNHWCCUDAKernel(L229), GlobalAveragePoolingBackwardNCHWCUDAKernel(L289), GlobalAveragePoolingBackwardNHWCCUDAKernel(L308), AveragePool1DBackwardNCHWCUDAKernel(L325), AveragePool1DBackwardNHWCCUDAKernel(L368), AveragePool2DBackwardNCHWCUDAKernel(L414), AveragePool2DBackwardNHWCCUDAKernel(L474), AveragePool3DBackwardNCHWCUDAKernel(L537), AveragePool3DBackwardNHWCCUDAKernel(L614), MaxPool1DForwardNCHWCUDAKernel(L1169), MaxPool1DForwardNHWCCUDAKernel(L1197), MaxPool2DForwardNCHWCUDAKernel(L1227), MaxPool2DForwardNHWCCUDAKernel(L1268), MaxPool3DForwardNCHWCUDAKernel(L1312), MaxPool3DForwardNHWCCUDAKernel(L1365), GlobalMaxPoolingBackwardNCHWCUDAKernel(L1421), GlobalMaxPoolingBackwardNHWCCUDAKernel(L1442), MaxPool1DBackwardNCHWCUDAKernel(L1464), MaxPool1DBackwardNHWCCUDAKernel(L1500), MaxPool2DBackwardNCHWCUDAKernel(L1538), MaxPool2DBackwardNHWCCUDAKernel(L1589), MaxPool3DBackwardNCHWCUDAKernel(L1640), MaxPool3DBackwardNHWCCUDAKernel(L1703)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  pow_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [PowOpKernel(L19), PowBroadcast2Kernel(L32)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  prelu_op.cu:
+    类型: 显式__global__
+    算子: [PRelu, PReluGradient]
+    __global__: [PReluKernel(L10), PReluKernelNCHW(L17), PReluGradientKernelNCHW(L48), PReluGradientKernelNHWC(L63), PReluSharedWGradientKernelNCHW(L77), PReluWGradientKernelNCHW(L96), PReluWGradientKernelNHWC(L125)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reciprocal_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reduce_front_back_max_ops.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [columnwise_max_kernel(L18), rowwise_max_kernel(L41), columnwise_max_grad_kernel(L64), rowwise_max_grad_kernel(L83)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reduce_front_back_sum_mean_ops.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [columnwise_fill_kernel(L10), rowwise_fill_kernel(L30), rowwise_sum_kernel(L50), columnwise_sum_kernel(L75)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reduce_ops.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ComputeReduceMinMaxGradientCUDAKernel(L16)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reduction_ops.cu:
+    类型: 显式__global__
+    算子: [SumElements, SumElementsInt, SumSqrElements, RowwiseMax, ColwiseMax]
+    __global__: [rowwise_max_gradient_kernel(L34), colwise_max_gradient_kernel(L61)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  relu_n_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ReluNGradientCUDAKernel(L27)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  relu_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ReluCUDAKernel(L18)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  replace_nan_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [ReplaceNaN]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  resize_3d_op.cu:
+    类型: 显式__global__
+    算子: [ResizeNearest3D]
+    __global__: [NearestNeighbor3DKernel(L10), NearestNeighbor3DGradientKernel(L45)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  resize_op.cu:
+    类型: 显式__global__
+    算子: [ResizeNearest]
+    __global__: [NearestNeighborKernel(L10), NearestNeighborGradientKernel(L38)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  reverse_packed_segs_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [ReversePackedSegs]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  rmac_regions_op.cu:
+    类型: 显式__global__
+    算子: [RMACRegions]
+    __global__: [NumRMACRegionsKernel(L37), RMACRegionsKernel(L104)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  rms_norm_op.cu:
+    类型: 显式__global__
+    算子: [RMSNorm, RMSNormGradient]
+    __global__: [RowwiseRMSCUDAKernel(L18), RMSNormForwardCUDAKernel(L34), ComputeInternalGradientsCUDAKernel(L49), RMSNormBackwardCUDAKernel(L70), GammaBetaBackwardCUDAKernel(L88)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  roi_align_gradient_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [RoIAlignBackwardFeature(L76)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  roi_align_op.cu:
+    类型: 显式__global__
+    算子: [RoIAlign]
+    __global__: [RoIAlignForward(L67)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  roi_align_rotated_gradient_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [RoIAlignRotatedBackward(L74)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  roi_align_rotated_op.cu:
+    类型: 显式__global__
+    算子: [RoIAlignRotated]
+    __global__: [RoIAlignRotatedForward(L72)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  roi_pool_op.cu:
+    类型: 显式__global__
+    算子: [RoIPool, RoIPoolGradient]
+    __global__: [ROIPoolForward(L12), ROIPoolBackward(L79)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  rsqrt_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  scale_blobs_op.cu:
+    类型: 显式__global__
+    算子: [ScaleBlobs]
+    __global__: [ScaleBlobsCUDAKernel(L9), ScaleBlobsCUDAKernelManyTensors(L23), ScaleBlobsCUDAKernelBalanced(L157)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  segment_reduction_op_gpu.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [length_sum_kernel(L47), length_sum_gradient_kernel(L90), length_max_kernel(L130), length_weighted_sum_gradient_kernel(L175), length_weighted_sum_with_main_input_gradient_kernel(L211), sparse_length_max_kernel(L253), sparse_length_weighted_sum_kernel(L312), UnsortedSegmentSumKernel(L886), segment_lengths_kernel(L1045), sorted_segment_mean_kernel(L1052), sorted_segment_mean_gradient_kernel(L1159), length_max_gradient_kernel(L1535)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  selu_op.cu:
+    类型: 显式__global__
+    算子: [Selu, SeluGradient]
+    __global__: [SeluKernel(L8), SeluGradientKernel(L15)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sequence_ops.cu:
+    类型: 显式__global__
+    算子: [AddPadding, RemovePadding, GatherPadding]
+    __global__: [AddPaddingKernel(L17), RemovePaddingKernel(L82), gather_padding_kernel(L305)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sigmoid_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [SigmoidCUDAKernel(L13)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sin_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sinh_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [SinhGradientCUDAKernel(L12)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  slice_op.cu:
+    类型: 显式__global__
+    算子: [Slice, SliceGradient]
+    __global__: [SliceCopyKernel(L7)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  softmax_ops.cu:
+    类型: 显式__global__
+    算子: [SoftmaxWithLoss, Softmax, SoftmaxGradient]
+    __global__: [LabelCrossEntropyKernel(L15), LabelCrossEntropyGradientKernel(L30), LabelCrossEntropyGradientKernelWeighted(L42), ProbCrossEntropyKernel(L58), ProbCrossEntropyGradientKernel(L91), SpatialSoftmaxKernel(L109), SpatialCrossEntropyLossKernel(L147), SpatialSoftmaxLossGradientKernel(L179), SoftmaxNormalizeLogsKernel(L220), SoftmaxNormalizeKernel(L234), softmax_gradient_kernel(L800)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  softplus_op.cu:
+    类型: 显式__global__
+    算子: [Softplus]
+    __global__: [SoftplusKernel(L7)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  softsign_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [SoftsignCUDAKernel(L20)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  space_batch_op_gpu.cu:
+    类型: 显式__global__
+    算子: [SpaceToBatch, BatchToSpace]
+    __global__: [SpaceToBatch(L7), BatchToSpace(L92)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sparse_lp_regularizer_op_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [SparseLpRegularizer]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sparse_normalize_op_gpu.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  sparse_to_dense_op.cu:
+    类型: 显式__global__
+    算子: [SparseToDense]
+    __global__: [SparseToDenseKernel(L10)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  spatial_batch_norm_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [SpatialBN, SpatialBNGradient]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  spatial_batch_norm_op_cudnn.cu:
+    类型: 其他(无直接kernel)
+    算子: [SpatialBN, SpatialBNGradient]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  stump_func_op.cu:
+    类型: 显式__global__
+    算子: [StumpFunc]
+    __global__: [StumpFuncKernel(L25)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  summarize_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Summarize]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  swish_op.cu:
+    类型: 显式__global__
+    算子: [SwishGradient]
+    __global__: [SwishCUDAKernel(L10), SwishGradientCUDAKernel(L21)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  tan_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  tanh_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  thresholded_relu_op.cu:
+    类型: 显式__global__
+    算子: [ThresholdedRelu]
+    __global__: [ThresholdedReluKernel(L7)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  tile_op.cu:
+    类型: 显式__global__
+    算子: [Tile, TileGradient]
+    __global__: [TileCopyCUDAKernel(L13)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  top_k.cu:
+    类型: 显式__global__
+    算子: [TopK, TopKGradient]
+    __global__: [FlattenIndicesCUDAKernel(L105), SetTopKGradientCUDAKernel(L127)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  transpose_op.cu:
+    类型: 其他(无直接kernel)
+    算子: [Transpose]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  unique_ops.cu:
+    类型: 显式__global__
+    算子: [Unique]
+    __global__: [remap_kernel(L31)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  unsafe_coalesce.cu:
+    类型: 其他(无直接kernel)
+    算子: [UnsafeCoalesce]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  upsample_op.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [UpsampleBilinearKernel(L24), UpsampleBilinearGradientKernel(L79)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  utility_ops.cu:
+    类型: 显式__global__
+    算子: [Print, Flatten, FlattenToVec, Alias, ResizeLike, Sum, WeightedSum, EnsureDense, NanCheck, ScatterAssign, Size, Range]
+    __global__: [NanCheckKernel(L45), AxpySliceKernel(L143), AxpySliceKernel2(L172), scatter_assign_kernel(L292), RangeKernel(L334)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  weighted_sample_op.cu:
+    类型: 显式__global__
+    算子: [WeightedSample]
+    __global__: [WeightedSampleKernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## NestedTensor
+  NestedTensorBinaryOps.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [op_dense_esuhm(L28)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND2]
+  NestedTensorMatmul.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  NestedTensorTransformerFunctions.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [remove_padding_transform0213_2(L37), remove_padding_2(L78), remove_padding(L111), add_padding_1(L246), add_padding_2(L284), add_padding_3(L328)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## Transformer注意力
+  attention.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [transform_bias_rescale_qkv_kernel(L57), transform_bias_rescale_qkv_add_padding_kernel(L158), rand_uniform_kernel(L1123)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND2]
+  attention_backward.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_bwd_hdim128.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_bwd_hdim32.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_bwd_hdim64.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_fwd_hdim128.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_fwd_hdim32.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  fmha_fwd_hdim64.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k128.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k128_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k32.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k32_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k64.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k64_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k65536.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k65536_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_bf16_aligned_k96.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k128.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125), __launch_bounds__(L144), __launch_bounds__(L163), __launch_bounds__(L182), __launch_bounds__(L201)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k128_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k32.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k32_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k64.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k64_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k65536.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k65536_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_aligned_k96.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k128.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k128_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k32.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k32_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k64.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k64_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k65536.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f16_notaligned_k65536_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k128.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k128_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k32.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k32_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k64.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k64_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k65536.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_aligned_k65536_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k128.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k128_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k32.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k32_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k64.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k64_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k65536.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassB_f32_notaligned_k65536_dropout.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassF_bf16_aligned.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassF_f16_aligned.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125), __launch_bounds__(L144), __launch_bounds__(L163), __launch_bounds__(L182), __launch_bounds__(L201), __launch_bounds__(L220)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassF_f16_notaligned.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125), __launch_bounds__(L144), __launch_bounds__(L163)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassF_f32_aligned.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125), __launch_bounds__(L144), __launch_bounds__(L163), __launch_bounds__(L182), __launch_bounds__(L201), __launch_bounds__(L220)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cutlassF_f32_notaligned.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [__launch_bounds__(L11), __launch_bounds__(L30), __launch_bounds__(L49), __launch_bounds__(L68), __launch_bounds__(L87), __launch_bounds__(L106), __launch_bounds__(L125), __launch_bounds__(L144), __launch_bounds__(L163)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## 分布式
+  quantization_gpu.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [_float_to_bfloat16_cuda_kernel(L10), _bfloat16_to_float_cuda_kernel(L32)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## 基础设施
+  Sleep.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [spin_kernel(L8)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cub-RadixSortKeys.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cub-RadixSortPairs.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  cub.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  IndexUtils.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  jiterator.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+
+## 稀疏张量
+  SoftMax.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [cuda_sparse_coo_softmax_kernel(L92), cuda_sparse_coo_softmax_backward_kernel(L150)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES, AT_DISPATCH_FLOATING_TYPES]
+  SparseCUDATensor.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4]
+  SparseCUDATensorMath.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [_sparse_sum_backward_cuda_kernel(L509), search_end_matrix_indices_cuda_kernel(L678)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND1, AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES]
+  SparseCsrTensorMath.cu:
+    类型: 显式__global__
+    算子: [_convert_indices_from_coo_to_csr_structured_cuda, _convert_indices_from_csr_to_coo_structured_cuda]
+    __global__: [convert_indices_from_coo_to_csr_cuda_kernel(L54), convert_indices_from_csr_to_coo_cuda_kernel(L88), reduce_sparse_csr_dim0_cuda_kernel(L352), reduce_crow_indices_dim1_cuda_kernel(L465), reduce_sparse_csr_dim1_cuda_kernel(L482)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND4, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INTEGRAL_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2, AT_DISPATCH_ALL_TYPES_AND_COMPLEX_AND2]
+  SparseMatMul.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_AND_COMPLEX_TYPES_AND2, AT_DISPATCH_FLOATING_TYPES]
+  SparseSemiStructuredLinear.cu:
+    类型: 其他(无直接kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_SWITCH]
+
+## 量化
+  Activation.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_QINT_TYPES]
+  AffineQuantizer.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 6
+    AT_DISPATCH: [AT_DISPATCH_QINT_TYPES, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_QINT_TYPES, AT_DISPATCH_QINT_TYPES]
+  EmbeddingBag.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [embedding_bag_nbits_rowwise_offsets_kernel(L87)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [AT_DISPATCH_INDEX_TYPES, AT_DISPATCH_INDEX_TYPES]
+  FakeQuantizeCore.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [fake_quant_tensor_cachemask_stub, fake_quant_tensor_cachemask_tensor_qparams_stub, fake_quant_grad_learnable_tensor_stub, fake_quant_per_channel_cachemask_stub, fake_quant_grad_learnable_channel_stub]
+    __global__: [无]
+    gpu_kernel调用: 8
+    AT_DISPATCH: [AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF, AT_DISPATCH_FLOATING_TYPES_AND_HALF]
+  FusedObsFakeQuant.cu:
+    类型: 显式__global__
+    算子: [(无注册算子)]
+    __global__: [ChooseQuantizationParamsKernelImpl(L25), MovingAverageMinMax(L103)]
+    gpu_kernel调用: 0
+    AT_DISPATCH: [无]
+  IntReprQuant.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_QINT_TYPES]
+  MakePerTensorQuantizedTensor.cu:
+    类型: 框架生成(gpu_kernel)
+    算子: [(无注册算子)]
+    __global__: [无]
+    gpu_kernel调用: 1
+    AT_DISPATCH: [AT_DISPATCH_QINT_TYPES]
